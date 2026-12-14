@@ -1,0 +1,41 @@
+{
+ "name": "trio_fan",
+ "width": 2400,
+ "height": 1600,
+ "region": [
+  148,
+  187,
+  2103,
+  1240
+ ],
+ "phones": 3,
+ "encScale": 2.0,
+ "encGamma": 2.2,
+ "exposure": 0.0,
+ "view": "Khronos PBR Neutral",
+ "screenAspect": 0.4602510460251046,
+ "matte": [
+  172,
+  216,
+  2056,
+  1208
+ ],
+ "shadowPerPhone": true,
+ "shadow": [
+  0,
+  0,
+  2400,
+  1600
+ ],
+ "colour": [
+  0,
+  0,
+  2400,
+  1600
+ ],
+ "finish": [
+  0.01161,
+  0.02519,
+  0.08866
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "name": "hero_stand",
+ "width": 1920,
+ "height": 2400,
+ "region": [
+  458,
+  264,
+  779,
+  1789
+ ],
+ "phones": 1,
+ "encScale": 2.0,
+ "encGamma": 2.2,
+ "exposure": 0.0,
+ "view": "Khronos PBR Neutral",
+ "screenAspect": 0.4602510460251046,
+ "matte": [
+  482,
+  277,
+  768,
+  1760
+ ],
+ "shadow": [
+  0,
+  0,
+  1920,
+  2400
+ ],
+ "colour": [
+  0,
+  276,
+  1920,
+  2124
+ ],
+ "finish": [
+  0.01161,
+  0.02519,
+  0.08866
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "lilac_pair",
+ "width": 2400,
+ "height": 1600,
+ "region": [
+  392,
+  190,
+  1460,
+  1229
+ ],
+ "phones": 2,
+ "encScale": 2.0,
+ "encGamma": 2.2,
+ "exposure": 0.0,
+ "view": "Khronos PBR Neutral",
+ "screenAspect": 0.4602510460251046,
+ "matte": [
+  424,
+  214,
+  1423,
+  1185
+ ],
+ "shadow": [
+  0,
+  0,
+  2400,
+  1600
+ ],
+ "shadowPerPhone": true,
+ "colour": [
+  0,
+  0,
+  2400,
+  1600
+ ],
+ "finish": [
+  0.01161,
+  0.02519,
+  0.08866
+ ]
+}
