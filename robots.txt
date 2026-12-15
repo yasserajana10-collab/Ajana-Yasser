@@ -21,4 +21,4 @@ User-agent: Diffbot
 User-agent: ImagesiftBot
 Disallow: /
 
-Sitemap: https://yasserajana10-collab.github.io/Ajana-Yasser/sitemap.xml
+Sitemap: https://yasserajana.pages.dev/sitemap.xml
