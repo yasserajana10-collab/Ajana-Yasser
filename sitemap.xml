@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yasserajana.pages.dev/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://yasserajana.pages.dev/route.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://yasserajana.pages.dev/legal/privacy.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://yasserajana.pages.dev/legal/terms.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://yasserajana.pages.dev/legal/cookies.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://yasserajana.pages.dev/legal/legal-notice.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yasserajana.pages.dev/route</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yasserajana.pages.dev/legal/privacy</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yasserajana.pages.dev/legal/terms</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yasserajana.pages.dev/legal/cookies</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yasserajana.pages.dev/legal/legal-notice</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
